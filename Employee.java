@@ -29,7 +29,9 @@ public class Employee {
     }
 
     public int raisedSalay (int percent) {
-        return salary = salary * percent/100;
+        double raiseAmount = salary * (percent / 100);
+        salary = (int) (salary + raiseAmount);
+        return salary;       //add a raisedAmount variable then add that to the salary
     }
 
 
